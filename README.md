@@ -1,4 +1,4 @@
-# <h1 align="center">Halbinsel</h1>
+<h1 align="center">Halbinsel</h1>
 
 <p align="center">
   <strong>Yet another dynamic Mac notch.</strong><br>
@@ -14,119 +14,128 @@
 
 <p align="center">
   <a href="https://github.com/alexanderbugar/Halbinsel/releases">
-    <img src="https://img.shields.io/github/v/release/alexanderbugar/Halbinsel?include_prereleases&sort=semver&style=flat-square&label=Release&color=4078C0" alt="Release">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;label=RELEASE&amp;logo=lu:Tag&amp;valueColor=60A5FA" />
+      <img alt="Latest release" src="https://shieldcn.dev/github/release/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;label=RELEASE&amp;logo=lu:Tag&amp;valueColor=2563EB" />
+    </picture>
   </a>
   <a href="https://github.com/alexanderbugar/Halbinsel/releases">
-    <img src="https://img.shields.io/github/downloads/alexanderbugar/Halbinsel/total?style=flat-square&label=Downloads&color=8257C7" alt="Downloads">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;label=DOWNLOADS&amp;logo=lu:CloudDownload&amp;valueColor=A78BFA" />
+      <img alt="Total downloads" src="https://shieldcn.dev/github/downloads/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;label=DOWNLOADS&amp;logo=lu:CloudDownload&amp;valueColor=7C3AED" />
+    </picture>
   </a>
-  <img src="https://img.shields.io/badge/macOS-15%2B-555555?style=flat-square&logo=apple&logoColor=white" alt="macOS 15+">
-  <img src="https://img.shields.io/badge/Architecture-Universal-555555?style=flat-square" alt="Universal">
-  <img src="https://img.shields.io/badge/Swift-Native-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Built with Swift">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/UPDATES-SIGNED.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=lu:ShieldCheck&amp;valueColor=4ADE80" />
+    <img alt="Signed updates" src="https://shieldcn.dev/badge/UPDATES-SIGNED.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=lu:ShieldCheck&amp;valueColor=16A34A" />
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/MACOS-15%2B.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=apple" />
+    <img alt="macOS 15 or later" src="https://shieldcn.dev/badge/MACOS-15%2B.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=apple" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/BUILT%20WITH-SWIFT.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=swift&amp;valueColor=FB923C" />
+    <img alt="Built with Swift" src="https://shieldcn.dev/badge/BUILT%20WITH-SWIFT.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=swift&amp;valueColor=EA580C" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/ARCH-UNIVERSAL.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=lu:Cpu" />
+    <img alt="Apple silicon and Intel" src="https://shieldcn.dev/badge/ARCH-UNIVERSAL.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=lu:Cpu" />
+  </picture>
 </p>
 
-<!-- HERO: Add a high-quality animation of Halbinsel expanding and collapsing. -->
-<!-- <p align="center"><img src="assets/hero.gif" width="100%" alt="Halbinsel in motion"></p> -->
+<!-- <p align="center"><img src="assets/hero.gif" alt="Halbinsel in motion" width="100%"></p> -->
 
----
+I've always liked the Dynamic Island on the iPhone and wanted something similar on my Mac.
 
-I've always liked the idea of the Dynamic Island on the iPhone and wanted something on my Mac that felt just as intentional.
+There certainly isn't a shortage of applications that do this already, but I wanted to make one that felt as close to a native macOS feature as possible. Something I would actually want to have running on my own Mac all the time.
 
-There are already plenty of applications that bring the Dynamic Island to macOS. With Halbinsel, I wanted to focus less on how much I could fit into the notch and more on how natural I could make the experience feel.
+Most of the development went into the smaller details: the curvature of the notch, the spring animations, the way content moves in and out of it, and how it responds to gestures.
 
-A considerable amount of time went into things most people probably won't consciously notice. The curvature where the notch meets the display, the way content emerges from it, the spring animations, the responsiveness of gestures, and how each individual element transitions into the next.
-
-The idea behind Halbinsel is simple. It shouldn't feel like another application running on your Mac. It should feel like part of it.
+Halbinsel started as a personal project. I figured I might as well make it available to anyone who enjoys these things as much as I do.
 
 Built natively with SwiftUI and AppKit.
 
 ## Features
 
-### Your music, always within reach.
+### Now Playing
 
-See what's playing, control playback, adjust volume, and scrub through a track without leaving the application you're working in.
+Control your music directly from the notch. Halbinsel displays album artwork, playback information and a waveform driven by actual audio levels.
 
-Album artwork, adaptive colors and real-time audio visualization make the island feel alive without being unnecessarily distracting.
+Skip tracks, seek through them, adjust the volume or change the active media source without leaving whatever you're doing.
 
-<!-- <p align="center"><img src="assets/now-playing.png" width="100%" alt="Halbinsel Now Playing"></p> -->
+<!-- <p align="center"><img src="assets/now-playing.png" alt="Expanded music player" width="100%"></p> -->
 
-### More than one thing at a time.
+### Live Activities
 
-Activities can coexist without competing for your attention. Switch between primary and secondary activities, expand them independently, or hide the ones you don't need.
+Multiple activities can coexist in the notch. Expand either island, switch which activity takes priority, or hide individual activities altogether.
 
-The island adapts to what you're doing rather than expecting you to adapt to it.
+Charging, full-charge and low-battery notifications are integrated into the same interface.
 
-<!-- <p align="center"><img src="assets/activities.gif" width="100%" alt="Multiple simultaneous activities"></p> -->
+<!-- <p align="center"><img src="assets/activities.gif" alt="Primary and secondary activities" width="100%"></p> -->
 
-### Designed around motion.
+### Gestures and Animations
 
-Every interaction has been carefully considered, from opening the island to something as simple as hovering over a playback control.
+Halbinsel uses spring-based animations throughout the interface. The notch responds to dragging, hovering, scrolling, clicking and holding, with haptic feedback on supported trackpads.
 
-Continuous geometry, carefully tuned spring animations, interactive gestures and subtle haptic feedback make Halbinsel feel responsive and physically connected to your display.
+Most gestures can be reassigned in Settings, including the individual interactions with the compact music player.
 
-<!-- <p align="center"><img src="assets/gestures.gif" width="100%" alt="Interactive gestures and fluid transitions"></p> -->
+<!-- <p align="center"><img src="assets/gestures.gif" alt="Interactive notch gestures" width="100%"></p> -->
 
-### A little more personal.
+### Appearance
 
-Choose how Halbinsel looks, behaves and responds to your gestures.
+Customize the appearance and behavior of the notch, including native Liquid Glass on macOS 26 and later.
 
-- Native Liquid Glass appearance on supported versions of macOS.
-- Customizable playback gestures and secondary activity controls.
-- Charging and battery notifications.
-- Configurable display placement, including Macs without a physical notch.
-- Interactive settings previews.
-- Fine-grained appearance and animation controls.
+Halbinsel also works on displays without a physical notch and can be configured to appear on individual displays.
 
-<!-- <p align="center"><img src="assets/appearance.png" width="100%" alt="Halbinsel appearance customization"></p> -->
+<!-- <p align="center"><img src="assets/appearance.png" alt="Halbinsel appearance and Liquid Glass" width="100%"></p> -->
 
-<!-- <p align="center"><img src="assets/settings.png" width="100%" alt="Native Halbinsel settings"></p> -->
+### Settings
 
-### Native by design.
+A native macOS settings window with interactive previews, customizable gestures, appearance controls and a few hidden developer options for those who like to tinker.
 
-Halbinsel is a standalone macOS application built with Swift, SwiftUI, AppKit and Core Animation.
-
-No Electron. No embedded browser. No account required.
-
-Automatic updates are handled by Sparkle, with cryptographically signed update feeds and downloads.
+<!-- <p align="center"><img src="assets/settings.png" alt="Halbinsel settings" width="100%"></p> -->
 
 ## Installation
 
-**Requirements:** macOS 15 or later, running on Apple silicon or Intel.
+Halbinsel requires **macOS 15 or later** and runs natively on both Apple silicon and Intel Macs.
 
-1. Download the latest `.dmg` from [GitHub Releases](https://github.com/alexanderbugar/Halbinsel/releases).
-2. Open the downloaded disk image.
-3. Drag Halbinsel into your Applications folder.
-4. Launch Halbinsel and follow the initial setup.
+1. Download the latest `.dmg` from [Releases](https://github.com/alexanderbugar/Halbinsel/releases).
+2. Open the disk image and drag Halbinsel into your Applications folder.
+3. Launch Halbinsel.
 
-Halbinsel is currently distributed as a release candidate and is not yet notarized by Apple. macOS may require you to approve the application under **System Settings → Privacy & Security**.
+<!-- <p align="center"><img src="assets/welcome.png" alt="Halbinsel welcome window" width="100%"></p> -->
+
+Halbinsel is currently in its release candidate stage and is not yet notarized by Apple. You may need to approve its first launch under **System Settings → Privacy & Security**.
 
 Only download Halbinsel from this repository.
 
-<!-- <p align="center"><img src="assets/welcome.png" width="100%" alt="Halbinsel welcome experience"></p> -->
-
 ## Updates
 
-Halbinsel includes a built-in updater. Once installed, future releases can be downloaded and installed directly from the application.
+Halbinsel includes automatic updates through Sparkle. Both the update feed and the downloads are cryptographically signed.
 
-Update preferences and manual update checks are available under **Settings → About**.
+You can check for updates manually or configure automatic updates under **Settings → About**.
 
 ## Privacy
 
-Halbinsel does not require an account or a dedicated cloud service.
+No account is required to use Halbinsel.
 
-Permissions are used to provide specific system integrations, including media playback controls and audio visualization. Audio visualization uses system audio levels to animate the waveform.
+Media playback and audio visualization are handled locally. Halbinsel requests system permissions where necessary for playback controls and audio visualization.
 
-Automatic update checks communicate with GitHub to retrieve release information.
+Update checks communicate with GitHub.
 
-## Development
+## Feedback
 
-Halbinsel is independently developed and is still actively evolving.
+There are undoubtedly things that could work better, look better, or simply feel better.
 
-This repository serves as the official distribution channel for the application, release notes and updates. The application's source code is not publicly distributed.
+Halbinsel is still a personal project that I'm actively working on. If you encounter something that doesn't work quite right, I'd appreciate hearing about it.
+
+This repository serves as the official distribution channel for Halbinsel. The application's source code is not publicly available.
 
 ## Acknowledgements
 
 - [MediaRemote Adapter](https://github.com/ungive/mediaremote-adapter) for macOS Now Playing integration.
-- [Sparkle](https://github.com/sparkle-project/Sparkle) for native application updates.
+- [Sparkle](https://github.com/sparkle-project/Sparkle) for automatic updates.
 - Mia Galassi for the original artwork.
 
 ## License
