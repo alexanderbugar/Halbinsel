@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Halbinsel</title>
+    <link>https://github.com/alexanderbugar/Halbinsel</link>
+    <description>Most recent updates to Halbinsel</description>
+    <language>en</language>
+    <item>
+      <title>Halbinsel 0.1.0-rc.1</title>
+      <pubDate>Thu, 10 Dec 2026 06:03:40 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.1.0-rc.1/Halbinsel-v0.1.0-rc.1.dmg" length="6537527" type="application/octet-stream" sparkle:edSignature="FL1nNulmGJlOAQxOarmD3J16nYhHpa4qeRPzOXtGJDXLTbTG0Fu2fFLkSaAN0F3Fd/ii/8h/kiFi/ZRYqgDUBQ=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 4+WX5UrDl+V3+6X+JJPFwXpw7WK7wWXydQzUau7w6a29XUmJph/eaJSrytVjj1PkAosQrQhGKbYC3EeGri8ZAg==
+length: 1241
+-->
