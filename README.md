@@ -44,57 +44,59 @@
   </picture>
 </p>
 
-<!-- <p align="center"><img src="assets/hero.gif" alt="Halbinsel in motion" width="100%"></p> -->
+<p align="center"><img src="media/hero-opening-black.webp" alt="Halbinsel opening and closing" width="100%"></p>
 
 I've always liked the Dynamic Island on the iPhone and wanted something similar on my Mac.
 
-There certainly isn't a shortage of applications that do this already, but I wanted to make one that felt as close to a native macOS feature as possible. Something I would actually want to have running on my own Mac all the time.
+There certainly isn't a shortage of applications that do this already. I wanted one that felt like it should've come with macOS in the first place, something I'd actually leave running on my own Mac all the time.
 
-Most of the development went into the smaller details: the curvature of the notch, the spring animations, the way content moves in and out of it, and how it responds to gestures.
+Probably more time than necessary went into the details most people won't notice individually: the curvature of the notch, the blur, the motion, the glyph animations, how it responds to gestures.
 
-Halbinsel started as a personal project. I figured I might as well make it available to anyone who enjoys these things as much as I do.
-
-Built natively with SwiftUI and AppKit.
+I originally made it for myself and figured I might as well make it available to others. It's built with SwiftUI and AppKit.
 
 ## Features
 
 ### Now Playing
 
-Control your music directly from the notch. Halbinsel displays album artwork, playback information and a waveform driven by actual audio levels.
+It shows what's playing, with artwork, playback info and a waveform driven by the actual audio levels. You can skip tracks, seek, change the volume or switch the media source without leaving whatever you're doing.
 
-Skip tracks, seek through them, adjust the volume or change the active media source without leaving whatever you're doing.
+**Like it frosty?** The glass material has a frosted option, and you can set how much of your wallpaper comes through.
 
-<!-- <p align="center"><img src="assets/now-playing.png" alt="Expanded music player" width="100%"></p> -->
+<p align="center"><img src="media/hero.png" alt="Expanded player in frosted glass" width="100%"></p>
+
+Closed, it stays a small player in the notch.
+
+<p align="center"><img src="media/compact-player.png" alt="Compact music player" width="80%"></p>
 
 ### Live Activities
 
-Multiple activities can coexist in the notch. Expand either island, switch which activity takes priority, or hide individual activities altogether.
+Several activities can share the notch. You can expand either one, change which takes priority, or hide the ones you don't want.
 
-Charging, full-charge and low-battery notifications are integrated into the same interface.
+<p align="center"><img src="media/multiple-activities.webp" alt="A timer activity appearing next to the compact music player" width="100%"></p>
 
-<!-- <p align="center"><img src="assets/activities.gif" alt="Primary and secondary activities" width="100%"></p> -->
+Charging, full-charge and low-battery notifications use the same interface. They open out of the player and collapse back into it.
+
+<p align="center"><img src="media/battery-notification.webp" alt="Battery notification opening from the compact player and closing again" width="100%"></p>
 
 ### Gestures and Animations
 
-Halbinsel uses spring-based animations throughout the interface. The notch responds to dragging, hovering, scrolling, clicking and holding, with haptic feedback on supported trackpads.
+Everything is spring-based. The notch responds to dragging, hovering, scrolling, clicking and holding, with haptic feedback on trackpads that support it. Content blurs when tracks change, the skip glyphs animate, and the notch stretches a little under your fingers before it lets go. I tried to match how Apple's own interfaces move.
 
-Most gestures can be reassigned in Settings, including the individual interactions with the compact music player.
+<p align="center"><img src="media/gestures-fast.webp" alt="Swiping to skip tracks" width="100%"></p>
 
-<!-- <p align="center"><img src="assets/gestures.gif" alt="Interactive notch gestures" width="100%"></p> -->
+Most gestures can be reassigned in Settings, including the individual interactions with the compact player.
 
 ### Appearance
 
-Customize the appearance and behavior of the notch, including native Liquid Glass on macOS 26 and later.
+There's native Liquid Glass on macOS 26 and later, and plain black if you'd rather have that. The notch can also pick up colors from the artwork. It works on displays without a physical notch and can be set to appear on specific displays only.
 
-Halbinsel also works on displays without a physical notch and can be configured to appear on individual displays.
+<p align="center"><img src="media/artwork-colors.png" alt="Notch using colors from the artwork" width="100%"></p>
 
-<!-- <p align="center"><img src="assets/appearance.png" alt="Halbinsel appearance and Liquid Glass" width="100%"></p> -->
+<p align="center"><img src="media/black-material.png" alt="Expanded player with the black material" width="100%"></p>
 
 ### Settings
 
-A native macOS settings window with interactive previews, customizable gestures, appearance controls and a few hidden developer options for those who like to tinker.
-
-<!-- <p align="center"><img src="assets/settings.png" alt="Halbinsel settings" width="100%"></p> -->
+A native settings window with live previews, reassignable gestures, appearance controls and a few hidden developer options for tinkering. Screenshots are at the bottom.
 
 ## Installation
 
@@ -103,8 +105,6 @@ Halbinsel requires **macOS 15 or later** and runs natively on both Apple silicon
 1. Download the latest `.dmg` from [Releases](https://github.com/alexanderbugar/Halbinsel/releases).
 2. Open the disk image and drag Halbinsel into your Applications folder.
 3. Launch Halbinsel.
-
-<!-- <p align="center"><img src="assets/welcome.png" alt="Halbinsel welcome window" width="100%"></p> -->
 
 Halbinsel is currently in its release candidate stage and is not yet notarized by Apple. You may need to approve its first launch under **System Settings → Privacy & Security**.
 
@@ -126,11 +126,15 @@ Update checks communicate with GitHub.
 
 ## Feedback
 
-There are undoubtedly things that could work better, look better, or simply feel better.
-
-Halbinsel is still a personal project that I'm actively working on. If you encounter something that doesn't work quite right, I'd appreciate hearing about it.
+There are certainly things that could work, look or feel better. It's still a personal project that I'm actively working on, so if something doesn't work quite right, I'd like to hear about it.
 
 This repository serves as the official distribution channel for Halbinsel. The application's source code is not publicly available.
+
+## A look at Settings
+
+<p align="center"><img src="media/settings-appearance.png" alt="Appearance settings" width="80%"></p>
+
+<p align="center"><img src="media/settings-playback.png" alt="Playback settings" width="80%"></p>
 
 ## Acknowledgements
 
