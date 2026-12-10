@@ -44,6 +44,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/alexanderbugar/Halbinsel/releases"><img src="media/download-button.svg" alt="Download for Mac" width="214"></a>
+</p>
+
 <p align="center"><img src="media/hero-opening-black.webp" alt="Halbinsel opening and closing" width="100%"></p>
 
 I've always liked the Dynamic Island on the iPhone and wanted something similar on my Mac.
