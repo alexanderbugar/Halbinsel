@@ -66,7 +66,7 @@ It shows what's playing, with artwork, playback info and a waveform driven by th
 
 Closed, it stays a small player in the notch.
 
-<p align="center"><img src="media/compact-player.png" alt="Compact music player" width="80%"></p>
+<p align="center"><img src="media/compact-player.png" alt="Compact music player" width="100%"></p>
 
 ### Live Activities
 
@@ -88,9 +88,9 @@ Most gestures can be reassigned in Settings, including the individual interactio
 
 ### Appearance
 
-There's native Liquid Glass on macOS 26 and later, and plain black if you'd rather have that. The notch can also pick up colors from the artwork. It works on displays without a physical notch and can be set to appear on specific displays only.
+There's native Liquid Glass on macOS 26 and later, and plain black if you'd rather have that. It works on displays without a physical notch and can be set to appear on specific displays only.
 
-<p align="center"><img src="media/artwork-colors.png" alt="Notch using colors from the artwork" width="100%"></p>
+<p align="center"><img src="media/glass-material.png" alt="Expanded player with the glass material" width="100%"></p>
 
 <p align="center"><img src="media/black-material.png" alt="Expanded player with the black material" width="100%"></p>
 
