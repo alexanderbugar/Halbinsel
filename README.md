@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <img src="media/badge-macos.svg" alt="macOS 15+" width="104" height="28">
-  <img src="media/badge-universal.svg" alt="Apple silicon + Intel" width="153" height="28">
-  <img src="media/badge-updates.svg" alt="Signed updates" width="130" height="28">
+  <a href="https://github.com/alexanderbugar/Halbinsel/releases"><img src="https://img.shields.io/github/downloads/alexanderbugar/Halbinsel/total?style=flat&amp;labelColor=black&amp;color=white&amp;label=Downloads" alt="Downloads"></a>
+  <a href="https://github.com/alexanderbugar/Halbinsel/stargazers"><img src="https://img.shields.io/github/stars/alexanderbugar/Halbinsel?style=flat&amp;labelColor=black&amp;color=white&amp;label=Stars" alt="Stars"></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/Architecture-Universal-white?style=flat&amp;labelColor=black" alt="Architecture: Universal"></a>
 </p>
 
 <p align="center"><img src="media/hero-opening-black.webp" alt="Halbinsel opening and closing" width="100%"></p>
