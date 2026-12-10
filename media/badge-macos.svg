@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="28" viewBox="0 0 104 28" role="img">
+  <title>macOS 15+</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .pill { fill: #23242a; stroke: #3c3d46 }
+      .icon { stroke: #b4b5c2 }
+      .label { fill: #ececf0 }
+    }
+  </style>
+  <rect class="pill" x=".5" y=".5" width="103" height="27" rx="13.5" fill="#f5f5f7" stroke="#dedee3"/>
+  <g class="icon" transform="translate(10 6)" fill="none" stroke="#575761" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="2.5" width="13" height="8.5" rx="1.5"/><path d="M.75 13.5h14.5"/>
+  </g>
+  <text class="label" x="32" y="18" fill="#313138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">macOS 15+</text>
+</svg>

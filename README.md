@@ -6,35 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alexanderbugar/Halbinsel/releases">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;label=RELEASE&amp;logo=lu:Tag&amp;valueColor=60A5FA" />
-      <img alt="Latest release" src="https://shieldcn.dev/github/release/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;label=RELEASE&amp;logo=lu:Tag&amp;valueColor=2563EB" />
-    </picture>
-  </a>
-  <a href="https://github.com/alexanderbugar/Halbinsel/releases">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/downloads/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;label=DOWNLOADS&amp;logo=lu:CloudDownload&amp;valueColor=A78BFA" />
-      <img alt="Total downloads" src="https://shieldcn.dev/github/downloads/alexanderbugar/Halbinsel.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;label=DOWNLOADS&amp;logo=lu:CloudDownload&amp;valueColor=7C3AED" />
-    </picture>
-  </a>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/UPDATES-SIGNED.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=lu:ShieldCheck&amp;valueColor=4ADE80" />
-    <img alt="Signed updates" src="https://shieldcn.dev/badge/UPDATES-SIGNED.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=lu:ShieldCheck&amp;valueColor=16A34A" />
-  </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/MACOS-15%2B.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=apple" />
-    <img alt="macOS 15 or later" src="https://shieldcn.dev/badge/MACOS-15%2B.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=apple" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/BUILT%20WITH-SWIFT.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=swift&amp;valueColor=FB923C" />
-    <img alt="Built with Swift" src="https://shieldcn.dev/badge/BUILT%20WITH-SWIFT.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=swift&amp;valueColor=EA580C" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/ARCH-UNIVERSAL.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=lu:Cpu" />
-    <img alt="Apple silicon and Intel" src="https://shieldcn.dev/badge/ARCH-UNIVERSAL.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=lu:Cpu" />
-  </picture>
+  <img src="media/badge-macos.svg" alt="macOS 15+" width="104" height="28">
+  <img src="media/badge-universal.svg" alt="Apple silicon + Intel" width="153" height="28">
+  <img src="media/badge-updates.svg" alt="Signed updates" width="130" height="28">
 </p>
 
 <p align="center"><img src="media/hero-opening-black.webp" alt="Halbinsel opening and closing" width="100%"></p>
