@@ -7,6 +7,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent updates to Halbinsel</description>
     <language>en</language>
     <item>
+      <title>Halbinsel 0.2.0-rc.2</title>
+      <pubDate>Sun, 13 Dec 2026 21:07:35 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.2.0-rc.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.2.0-rc.2/Halbinsel-v0.2.0-rc.2.dmg" length="9085629" type="application/octet-stream" sparkle:edSignature="YkPeX4BMwRlr0RgSboTw3M6c7rqwqaTY4MA0d0ousy8Ukc5xbOAoU65lnRYeTnLIDZcBuIgPVd+k8ENcfET2BA=="></enclosure>
+    </item>
+    <item>
       <title>Halbinsel 0.2.0-rc.1</title>
       <pubDate>Sun, 13 Dec 2026 16:42:45 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
@@ -40,6 +48,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: w0rqXKGretUXsu4yE+thxMCcrlSJXjTUA/lrvqVP+OT9DXLRu6sRiS2Nddxsh/gnBr+1SdbyybDetm4CmyolBQ==
-length: 3056
+edSignature: kHxFl6Dbp9yWeeb88KC3JepBOgisKgrRMEaSZUFQkiNvyzppBz1eFpO75x/MAjEv1gEw4c7RYjfgHHxyFLp6Dg==
+length: 3661
 -->
