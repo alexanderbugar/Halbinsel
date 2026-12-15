@@ -14,48 +14,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.2.0-rc.3/Halbinsel-v0.2.0-rc.3.dmg" length="9493838" type="application/octet-stream" sparkle:edSignature="0Hqb/0xj3cpkcXKWRwRc2s1ybaoohgTYqKMJWNLMUfJoW98AoDe8NXhZvqDLXl0kxgXmq+u1nKzl0dimKzYPBA=="></enclosure>
     </item>
-    <item>
-      <title>Halbinsel 0.2.0-rc.2</title>
-      <pubDate>Sun, 13 Dec 2026 21:07:35 GMT</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>0.2.0-rc.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.2.0-rc.2/Halbinsel-v0.2.0-rc.2.dmg" length="9085629" type="application/octet-stream" sparkle:edSignature="YkPeX4BMwRlr0RgSboTw3M6c7rqwqaTY4MA0d0ousy8Ukc5xbOAoU65lnRYeTnLIDZcBuIgPVd+k8ENcfET2BA=="></enclosure>
-    </item>
-    <item>
-      <title>Halbinsel 0.2.0-rc.1</title>
-      <pubDate>Sun, 13 Dec 2026 16:42:45 GMT</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.2.0-rc.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.2.0-rc.1/Halbinsel-v0.2.0-rc.1.dmg" length="8941398" type="application/octet-stream" sparkle:edSignature="fnGTxcP6Xiupd8nz7kZaghgvmi8iBXmxHLsPSLrFypmw6/EdYflVNopWZL50Ruzc8P4nM9QCZ4288VIdpek0DA=="></enclosure>
-    </item>
-    <item>
-      <title>Halbinsel 0.1.0-rc.3</title>
-      <pubDate>Fri, 11 Dec 2026 20:52:39 GMT</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.1.0-rc.3/Halbinsel-v0.1.0-rc.3.dmg" length="7109078" type="application/octet-stream" sparkle:edSignature="YUC0op5e6yb2qkyZq4w86uiFq9OGBWycHt5RDgEh14hUpN+KhfJHSWZM+x8nGWw0fw+nRXEXkaZRpaC4/O11Cw=="></enclosure>
-    </item>
-    <item>
-      <title>Halbinsel 0.1.0-rc.2</title>
-      <pubDate>Thu, 10 Dec 2026 16:13:56 GMT</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.1.0-rc.2/Halbinsel-v0.1.0-rc.2.dmg" length="6542217" type="application/octet-stream" sparkle:edSignature="fwKu7gLuppFCeTBO5X7YtSsggsMW5ABWlQqX40ZT9Ocv+k+tY2+hDxYPnqTCAzJ6EtyErHkOMJhpyH+QL97BDg=="></enclosure>
-    </item>
-    <item>
-      <title>Halbinsel 0.1.0-rc.1</title>
-      <pubDate>Thu, 10 Dec 2026 06:03:40 GMT</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/alexanderbugar/Halbinsel/releases/download/v0.1.0-rc.1/Halbinsel-v0.1.0-rc.1.dmg" length="6537527" type="application/octet-stream" sparkle:edSignature="FL1nNulmGJlOAQxOarmD3J16nYhHpa4qeRPzOXtGJDXLTbTG0Fu2fFLkSaAN0F3Fd/ii/8h/kiFi/ZRYqgDUBQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +NC+dlqi6U0XkeBQGnDqvnoPPfY71NtkjWEZBsu9lVYqPcCpl9IFmzv56SFBI9ceUS1r6N1FrkQkYZdhzVi6DA==
-length: 4266
+edSignature: bwkZ7MMse9OXgVFZ7t4oy9jbNFu29jjvlWuw6JMP46rzjQ7yEfU3DDi5T7ppOSbE2QLxZ78a9OiTlXqChaiQBA==
+length: 1241
 -->
